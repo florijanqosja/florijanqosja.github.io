@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Florijan Qosja — Résumé</title>
+<style>
+  :root{
+    --ink:#0f172a; --muted:#475569; --faint:#64748b;
+    --brand:#7c3aed; --brand2:#22c55e; --line:#e2e8f0;
+    --sans: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --mono: "SFMono-Regular", Menlo, Consolas, monospace;
+  }
+  *{box-sizing:border-box}
+  @page{ size:A4; margin:14mm 15mm; }
+  html,body{margin:0;padding:0}
+  body{ font-family:var(--sans); color:var(--ink); font-size:10.5px; line-height:1.5; }
+
+  .head{ display:flex; align-items:center; gap:16px; padding-bottom:14px; border-bottom:2px solid var(--line); }
+  .avatar{
+    width:74px; height:74px; border-radius:50%; object-fit:cover; flex:0 0 74px;
+    border:3px solid transparent;
+    background:
+      linear-gradient(#fff,#fff) padding-box,
+      linear-gradient(135deg,var(--brand),var(--brand2)) border-box;
+  }
+  .head h1{ margin:0; font-size:24px; letter-spacing:-.4px; }
+  .head .role{ margin:2px 0 6px; font-size:12.5px; color:var(--brand); font-weight:650; }
+  .contact{ display:flex; flex-wrap:wrap; gap:4px 14px; font-size:9.8px; color:var(--muted); font-family:var(--mono); }
+  .contact a{ color:var(--muted); text-decoration:none; }
+
+  .summary{ margin:12px 0 4px; color:var(--muted); font-size:10.5px; }
+
+  h2{
+    font-size:11px; text-transform:uppercase; letter-spacing:1.2px; color:var(--faint);
+    margin:16px 0 8px; padding-bottom:4px; border-bottom:1px solid var(--line);
+  }
+
+  .job{ margin:0 0 11px; page-break-inside:avoid; }
+  .job .top{ display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+  .job .title{ font-weight:700; font-size:11.5px; }
+  .job .org{ color:var(--brand); }
+  .job .when{ color:var(--faint); font-family:var(--mono); font-size:9.5px; white-space:nowrap; }
+  .job .stack{ color:var(--faint); font-family:var(--mono); font-size:9px; margin:2px 0 4px; }
+  ul{ margin:4px 0 0; padding-left:15px; }
+  li{ margin:2px 0; color:var(--muted); }
+
+  .chips{ display:flex; flex-wrap:wrap; gap:5px; }
+  .chip{ border:1px solid var(--line); border-radius:999px; padding:3px 9px; font-size:9px; color:var(--muted); background:#f8fafc; }
+
+  .pub{ margin:0 0 8px; }
+  .pub .t{ font-weight:650; font-size:10.5px; }
+  .pub .d{ color:var(--muted); }
+  .pub a{ color:var(--brand); text-decoration:none; }
+</style>
+</head>
+<body>
+  <header class="head">
+    <img class="avatar" src="static/me.png" alt="Florijan Qosja" />
+    <div>
+      <h1>Florijan Qosja</h1>
+      <div class="role">Lead Software Engineer · Full-Stack Engineer</div>
+      <div class="contact">
+        <span>London, UK</span>
+        <a href="mailto:qosjaflorijan@gmail.com">qosjaflorijan@gmail.com</a>
+        <a href="https://github.com/florijanqosja">github.com/florijanqosja</a>
+        <a href="https://www.linkedin.com/in/florijan-qosja">linkedin.com/in/florijan-qosja</a>
+      </div>
+    </div>
+  </header>
+
+  <p class="summary">
+    Full-Stack Engineer and engineering lead who thrives on ownership — taking ideas from zero to shipped and
+    keeping them healthy in production. I build clean systems, readable code, and pragmatic architecture that
+    teams can iterate on, with a strong focus on reliability, correctness, and money-movement systems.
+  </p>
+
+  <h2>Experience</h2>
+
+  <div class="job">
+    <div class="top">
+      <div class="title"><span>Lead Software Engineer</span> — <span class="org">Level Financial Technology</span></div>
+      <div class="when">Jan 2026 — Present</div>
+    </div>
+    <div class="stack">Engineering Leadership • Architecture • Reliability • SLIs/SLOs • Observability • Hiring • EWA Platform</div>
+    <ul>
+      <li>Own engineering execution and technical direction for an EWA (Earned Wage Access) platform.</li>
+      <li>Manage a technical team of 8 engineers, leading delivery across critical systems.</li>
+      <li>Scale the team and reduce key-person dependency across critical systems.</li>
+      <li>Establish operating cadence for delivery, reliability, and incidents.</li>
+      <li>Lead hiring and build a high-performing engineering team.</li>
+      <li>Ensure correctness and reliability of money-movement systems.</li>
+      <li>Introduce SLIs/SLOs and strengthen system observability.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="top">
+      <div class="title"><span>Senior Software Engineer</span> — <span class="org">Level Financial Technology</span></div>
+      <div class="when">May 2025 — Jan 2026</div>
+    </div>
+    <div class="stack">TypeScript • React • Docker • CI/CD • AWS • Postgres • MongoDB • GitLab • DevOps</div>
+    <ul>
+      <li>Led architecture and delivery of user-facing features and platform services.</li>
+      <li>Owned CI/CD, containerization (Docker), deployments and operational reliability.</li>
+      <li>Designed and maintained scalable REST APIs and PostgreSQL/MongoDB data models.</li>
+      <li>Improved developer workflows with GitLab pipelines, monitoring and observability.</li>
+      <li>Mentored engineers, defined requirements, and drove cross-team technical decisions.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="top">
+      <div class="title"><span>Full-Stack Engineer</span> — <span class="org">Level Financial Technology</span></div>
+      <div class="when">May 2023 — Jun 2025</div>
+    </div>
+    <div class="stack">JavaScript • TypeScript • React • Node • Docker • CI/CD • PostgreSQL • API Development</div>
+    <ul>
+      <li>Built core front-end flows in React and backend services (APIs) in Node/Python.</li>
+      <li>Implemented end-to-end features, tests, and performance optimizations to raise activation.</li>
+      <li>Contributed to infra improvements: containerization, CI pipelines and deployments.</li>
+      <li>Enhanced observability, code quality and participated in rigorous code reviews.</li>
+      <li>Collaborated with product and stakeholders to define requirements and deliver value.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="top">
+      <div class="title"><span>Full-Stack Engineer</span> — <span class="org">Ioton</span></div>
+      <div class="when">Sep 2021 — May 2023</div>
+    </div>
+    <div class="stack">React • Python • MQTT • REST • IoT</div>
+    <ul>
+      <li>Built responsive React UIs and reusable components; integrated with REST APIs.</li>
+      <li>Implemented Python back-end services with authentication, authorization and observability.</li>
+      <li>Designed MQTT publish/subscribe flows with message filtering and reliable delivery.</li>
+      <li>Optimized performance via profiling, caching and backend bottleneck fixes.</li>
+      <li>Ensured web accessibility (WCAG) and applied secure coding practices.</li>
+    </ul>
+  </div>
+
+  <h2>Projects</h2>
+  <div class="pub">
+    <div class="t">Albanian ASR <span class="d">· Python · ASR · ML</span></div>
+    <div class="d">AI speech-to-text for Albanian with a product-friendly interface and deployable pipeline — focused on accuracy, latency, and real-world usability. ·
+      <a href="https://uneduashqiperine.com/">uneduashqiperine.com</a> ·
+      <a href="https://github.com/florijanqosja/albanian-asr">github.com/florijanqosja/albanian-asr</a></div>
+  </div>
+  <div class="pub">
+    <div class="t">LexoLib <span class="d">· TypeScript · React · Postgres</span></div>
+    <div class="d">AI-powered reading companion that turns long or complex content into clear, usable insight — built around fast UX and reliability. ·
+      <a href="https://lexolib.com/">lexolib.com</a></div>
+  </div>
+  <div class="pub">
+    <div class="t">DovoAi <span class="d">· Node · API · DX</span></div>
+    <div class="d">Unified, searchable interface across code, infra, product docs, and user data — helping teams find answers quickly and ship with confidence. · Coming soon.</div>
+  </div>
+
+  <h2>Research</h2>
+  <div class="pub">
+    <div class="t">Sentiment Analysis from Speech in the Albanian Language <span class="d">· Published Paper, 2025</span></div>
+    <div class="d">Deep-learning approach for sentiment analysis in low-resource scenarios using HuBERT and wav2vec 2.0.</div>
+  </div>
+  <div class="pub">
+    <div class="t">Development of an Albanian Language Transcriber using AI <span class="d">· BSc Project Paper, 2023</span></div>
+    <div class="d">Automatic Speech Recognition (ASR) system for the low-resource Albanian language.</div>
+  </div>
+
+  <h2>Skills</h2>
+  <div class="chips">
+    <span class="chip">TypeScript</span><span class="chip">JavaScript</span><span class="chip">Python</span>
+    <span class="chip">SQL</span><span class="chip">React</span><span class="chip">Next.js</span>
+    <span class="chip">Node.js</span><span class="chip">REST APIs</span><span class="chip">GraphQL</span>
+    <span class="chip">Auth (JWT/OAuth)</span><span class="chip">Postgres</span><span class="chip">MongoDB</span>
+    <span class="chip">Redis</span><span class="chip">Data modeling</span><span class="chip">System design</span>
+    <span class="chip">Performance</span><span class="chip">Caching</span><span class="chip">Queues / async jobs</span>
+    <span class="chip">Testing (unit/integration/e2e)</span><span class="chip">CI/CD</span><span class="chip">Docker</span>
+    <span class="chip">AWS</span><span class="chip">Linux</span><span class="chip">Git</span>
+    <span class="chip">Monitoring &amp; observability</span><span class="chip">SLIs/SLOs</span><span class="chip">Secure coding</span>
+    <span class="chip">Accessibility (WCAG)</span><span class="chip">AI/ML fundamentals</span><span class="chip">LLMs &amp; prompting</span>
+    <span class="chip">RAG</span><span class="chip">Model evaluation</span><span class="chip">Vector search</span><span class="chip">MLOps</span>
+  </div>
+</body>
+</html>
